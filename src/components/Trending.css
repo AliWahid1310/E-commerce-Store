@@ -1,0 +1,235 @@
+.trending {
+  padding: 100px 0;
+  background: var(--bg-light);
+}
+
+.trending-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.trending-title-wrapper {
+  flex: 1;
+}
+
+.trending-description {
+  max-width: 400px;
+  font-size: 16px;
+  color: var(--text-light);
+  line-height: 1.6;
+  text-align: right;
+}
+
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.trending-card {
+  position: relative;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  animation: fadeInUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+.trending-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.trending-rank {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--primary);
+  color: var(--gold-light);
+  border-radius: var(--radius-sm);
+  z-index: 10;
+  font-family: 'Playfair Display', serif;
+}
+
+.trending-image {
+  position: relative;
+  aspect-ratio: 0.85;
+  overflow: hidden;
+}
+
+.trending-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.trending-card:hover .trending-image img {
+  transform: scale(1.08);
+}
+
+.trending-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, transparent 60%, rgba(0, 0, 0, 0.4) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 16px;
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.trending-card:hover .trending-overlay {
+  opacity: 1;
+}
+
+.trending-btn {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  color: var(--accent);
+  border-radius: 50%;
+  transition: var(--transition);
+}
+
+.trending-btn:hover {
+  background: var(--accent);
+  color: var(--white);
+  transform: scale(1.1);
+}
+
+.trending-info {
+  padding: 24px;
+}
+
+.trending-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+  font-family: 'Playfair Display', serif;
+}
+
+.trending-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.trending-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.trending-views {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Brands Section */
+.brands-section {
+  margin-top: 80px;
+  text-align: center;
+  padding-top: 60px;
+  border-top: 1px solid var(--border);
+}
+
+.brands-title {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  font-family: 'Inter', sans-serif;
+}
+
+.brands-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.brand-item {
+  font-size: 24px;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 4px;
+  color: var(--text-muted);
+  transition: var(--transition);
+  cursor: default;
+}
+
+.brand-item:hover {
+  color: var(--text-dark);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .trending-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brands-grid {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .trending {
+    padding: 60px 0;
+  }
+
+  .trending-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .trending-description {
+    text-align: left;
+    max-width: 100%;
+  }
+
+  .trending-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .trending-info {
+    padding: 16px;
+  }
+
+  .trending-name {
+    font-size: 15px;
+  }
+
+  .brands-grid {
+    gap: 30px;
+  }
+
+  .brand-item {
+    font-size: 18px;
+  }
+}
