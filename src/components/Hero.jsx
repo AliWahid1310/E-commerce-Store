@@ -30,7 +30,7 @@ const Hero = () => {
       title: 'Timeless Elegance',
       description: 'Embrace the season with sophisticated styles that transition effortlessly from day to night.',
       cta: 'View Collection',
-      image: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1920&q=80',
+      image: 'https://images.unsplash.com/photo-1445205170230-053b83016050?w=1920&q=80',
       color: 'dark'
     }
   ];
